@@ -1,0 +1,137 @@
+.h1 {
+  color: blue;
+  background-color: yellow;
+}
+label{
+    padding: 5px;
+}
+input{
+  margin: 15px 2px 2px 2px;
+    border:solid brown
+}
+#A {
+  color: brown;
+  background-color: blue;
+}
+.hassan {
+  color: rgb(30, 255, 0);
+  background-color: antiquewhite;
+}
+.hassan {
+  color: red;
+  background-color: black;
+}
+#A {
+  color: brown;
+  background-color: black;
+}
+button {
+  color: black;
+  background-color: blue;
+}
+label {
+  color: red;
+  background-color: black;
+}
+#A {
+  color: black;
+  background-color: transparent;
+}
+p,
+ol {
+  background-color: transparent;
+}
+li em {
+  color: blue;
+  background-color: black;
+}
+#B {
+  color: blueviolet;
+}
+#d {
+  background-color: blue;
+}
+#f {
+  background-color: brown;
+}
+#e {
+  background-color: yellowgreen;
+}
+#c {
+  background-color: violet;
+}
+.background {
+  background-color: black;
+  background-image: url(images/pexels-pixabay-326055.jpg);
+  background-position: bottom;
+
+  background-size: cover;
+  background-attachment: scroll;
+  
+  margin-left: 10px;
+
+  height: 1000px;
+  width: 1000px;
+}
+h1 {
+  background-color: yellowgreen;
+  border: 2px solid black;
+  height: 40px;
+  width: 90px;
+  overflow: hidden;
+}
+p {
+    font-size: large;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+    font-weight: bolder;
+    font-style: italic;
+    float: left;
+    flex-direction: row;
+    text-align: right;
+    text-decoration: double;
+}
+#DD {
+  color: rgb(255, 145, 0);
+  text-align: left;
+ line-height: 20px;
+ text-indent: 100px;
+ word-spacing: 10px;
+ text-transform: uppercase;
+ text-decoration: underline;
+ text-shadow: 1px 1px 2px black;
+}
+.para{
+  color: chartreuse;
+  background-color: brown;
+  text-align: unset;
+  border: 3px solid black;
+}
+.square{
+ height: 100px;
+ float: right;
+
+}
+.img{
+  text-align: unset;
+  float: right;
+}
+.flex-container{
+  display: flex;
+  width: 100%;
+  height: 500px;
+  flex-wrap: wrap;
+  align-content: stretch;
+  
+}
+.flex-item{
+  width: 75px;
+  height: 75px;
+  background-color: lightskyblue;
+  border: 2px solid black;
+  text-align: center;
+  line-height: 5;
+}
+#flex-item-1{
+  align-self:center ;
+}

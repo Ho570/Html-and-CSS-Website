@@ -1,0 +1,279 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.navbar {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2px 16px;
+
+  position: sticky;
+  top: 0;
+  left: 0;
+  box-shadow: 0 3px 15px rgb(192, 192, 192);
+  flex-wrap: wrap;
+}
+.navbar ul {
+  display: flex;
+  gap: 30px;
+  list-style-type: none;
+  text-transform: capitalize;
+  padding: 8px 16px;
+}
+.nav-items a {
+  list-style-type: none;
+  text-decoration: none;
+  font-size: 15px;
+  font-family: "Times New Roman", Times, serif;
+  color: black;
+  font-weight: 400;
+  letter-spacing: 4px;
+}
+.navbar li:hover {
+  background-color: rgb(195, 192, 192);
+}
+.navbar li {
+  padding: 8px 16px;
+  cursor: pointer;
+}
+.navbar h5:hover {
+  background-color: rgb(195, 192, 192);
+}
+.navbar h5 {
+  padding: 8px 16px;
+  cursor: pointer;
+}
+.navbar h5 a {
+  text-decoration: none;
+  font-size: 15px;
+  font-family: "Times New Roman", Times, serif;
+  color: black;
+  letter-spacing: 4px;
+  text-transform: capitalize;
+  font-weight: 200;
+  padding: 8px 16px;
+}
+.buger {
+  background-image: url(imgs/burger.jpg);
+  height: 100vh;
+  background-size: cover;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+}
+.buger-content h1 {
+  font-size: 36px;
+  margin: 10px 25px;
+  font-weight: 300;
+  letter-spacing: 4px;
+  color: rgb(119, 111, 111);
+}
+/* about section */
+
+.about {
+  display: flex;
+  padding: 64px 100px;
+  margin: 0px 90px;
+}
+
+.about .about-img {
+  flex: 1;
+}
+.about .about-img img {
+  width: 100%;
+  padding: 12px 10px;
+}
+.about .about-content {
+  text-align: center;
+  padding: 12px 55px;
+  flex: 1;
+}
+.about-content h1 {
+  margin-bottom: 40px;
+  font-size: 36px;
+  font-weight: 200;
+  letter-spacing: 4px;
+}
+.about-content h5 {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 200;
+  letter-spacing: 4px;
+}
+.about-content .first-para {
+  text-align: justify;
+  line-height: 29px;
+  font-family: "Times New Roman", Times, serif;
+  margin-bottom: 18px;
+}
+.about-content .second-para {
+  text-align: justify;
+  line-height: 29px;
+  font-family: "Times New Roman", Times, serif;
+  color: rgb(125, 114, 114);
+}
+/* menu-section */
+.menu {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 64px;
+  margin: 0px 90px;
+}
+.menu-combine .menu-header h1 {
+  font-size: 36px;
+  font-weight: lighter;
+  text-align: center;
+  letter-spacing: 4px;
+  margin-bottom: 50px;
+}
+.menu .menu-content h4 {
+  margin-bottom: 20px;
+  letter-spacing: 4px;
+  font-size: 20px;
+  font-weight: 200;
+}
+.menu .menu-content p {
+  margin-bottom: 50px;
+  font-size: 15px;
+  font-family: "Times New Roman", Times, serif;
+  color: rgb(125, 114, 114);
+}
+
+.menu .menu-img img {
+  width: 100%;
+}
+
+/* contact-section */
+.contact {
+  margin: 150px 80px;
+  padding: 0px 64px;
+}
+.contact .contact-content h1 {
+  font-size: 36px;
+  font-weight: 200;
+  padding: 60px 2px;
+  letter-spacing: 4px;
+  font-family: "Times New Roman", Times, serif;
+}
+.contact .contact-content p {
+  padding-bottom: 24px;
+  font-family: "Times New Roman", Times, serif;
+}
+.contact .contact-content .second-para {
+  color: #0a76ac;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: "Times New Roman", Times, serif;
+}
+.contact .contact-inputs {
+  padding: 8px 0px;
+}
+.contact .contact-inputs input {
+  padding: 16px 8px;
+  margin-bottom: 16px;
+  width: 100%;
+  font-family: "Times New Roman", Times, serif;
+  text-transform: uppercase;
+
+  border: none;
+  border-bottom: 1px solid black;
+}
+.contact .contact-inputs button {
+  background-color: #f1f1f1;
+  padding: 8px 16px;
+  margin-top: 30px;
+  border: none;
+  text-transform: uppercase;
+  font-family: "Times New Roman", Times, serif;
+}
+.footer .footer-content p {
+  font-size: 15px;
+  text-align: center;
+  background-color: #f1f1f1;
+  padding: 50px;
+  font-family: "Times New Roman", Times, serif;
+}
+.footer-content a {
+  color: black;
+}
+.footer-content a:hover {
+  color: green;
+}
+@media screen and (max-width: 1330px) {
+  .about {
+    padding: 64px 10px;
+    margin: 0px 30px;
+  }
+}
+@media screen and (max-width: 1030px) {
+  .about {
+    padding: 64px 10px;
+    margin: 0px 10px;
+  }
+  .about .about-content {
+    padding: 12px 25px;
+  }
+  .menu {
+    margin: 0px 40px;
+  }
+}
+@media screen and (max-width: 888px) {
+  .about {
+    padding: 64px 2px;
+    margin: 0px 2px;
+    flex-direction: column;
+  }
+  .about .about-content {
+    padding: 12px 12px;
+  }
+  .about .about-img {
+    display: flex;
+    justify-content: center;
+  }
+  .about .about-img img {
+    width: 60%;
+
+    padding: 12px 5px;
+  }
+  .menu {
+    margin: 0px 20px;
+    flex-direction: column;
+  }
+  .contact {
+    margin: 150px 20px;
+    padding: 0px 10px;
+  }
+  .menu .menu-img img {
+    width: 70%;
+  }
+  .menu .menu-img{
+    display: flex;
+    justify-content: center;
+  }
+  .footer .footer-content p {
+    
+    padding: 20px;
+   
+  }
+  .buger {
+   
+    height: 50vh;
+    
+    
+  }
+}
+@media screen and (max-width: 700px) {
+  .about {
+    padding: 13px 2px;
+    margin: 0px 2px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+  .about .about-content {
+    padding: 12px 7px;
+  }
+}
+  

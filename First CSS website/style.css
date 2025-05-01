@@ -1,0 +1,349 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+/* Navbar */
+.navbar {
+  background-color: black;
+  padding: 0 20px;
+}
+.navbar ul {
+  display: flex;
+  justify-content: flex-start;
+  text-transform: uppercase;
+  /* gap: 40px; */
+  flex-wrap: wrap;
+}
+
+.navbar li {
+  padding: 20px;
+  cursor: pointer;
+  margin: 0 20px;
+}
+
+.navbar li:hover {
+  background-color: grey;
+}
+
+.navbar-items a {
+  list-style-type: none;
+  color: #ffff;
+  text-decoration: none;
+  font-family: sans-serif;
+}
+
+/* Hero section */
+
+.hero {
+  height: 100vh;
+  background-image: url(./imgs/hero.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.hero .hero-content {
+  color: #ffff;
+  margin-bottom: 30px;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.hero .hero-content h4 {
+  font-size: 24px;
+  font-weight: 200;
+  margin-bottom: 20px;
+}
+.hero .hero-content p {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Band section */
+
+.band {
+  padding: 100px 300px;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.band-content h2 {
+  font-size: 30px;
+  font-weight: 300;
+  margin-bottom: 25px;
+}
+
+.band-content .slogan {
+  color: gray;
+  font-style: italic;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.band-content .desc {
+  font-size: 15px;
+  text-align: justify;
+  line-height: 22px;
+}
+
+.band-members {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 50px;
+}
+
+.band-members .member {
+  width: 154px;
+}
+
+.band-members .member p {
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.band-members .member img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+/* Tour section */
+.tour {
+  background-color: black;
+  padding: 100px 250px;
+  color: #ffffff;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.tour .tour-header h2 {
+  font-size: 30px;
+  font-weight: 200;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.tour .tour-header p {
+  color: gray;
+  font-style: italic;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.tour .summary {
+  text-align: left;
+  color: gray;
+}
+
+.tour .summary p {
+  background-color: #ffff;
+  padding: 10px;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.515);
+  font-size: 15px;
+}
+
+.tour .summary .badge {
+  background-color: red;
+  color: #ffff;
+  padding: 5px 10px;
+  margin-left: 20px;
+}
+
+.tour .tour-cards {
+  display: flex;
+  justify-content: space-around;
+  gap: 15px;
+  margin-top: 25px;
+}
+.tour .tour-cards .card {
+  background-color: #ffffff;
+}
+.tour .tour-cards .card img {
+  width: 100%;
+}
+
+.tour .tour-cards .card img:hover {
+  filter: brightness(0.4);
+}
+
+.tour .tour-cards .card-content {
+  background-color: #ffff;
+  color: black;
+  padding: 15px;
+  text-align: left;
+  font-size: 15px;
+}
+.tour .tour-cards .card-content h5 {
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+.tour .tour-cards .card-content .date {
+  color: gray;
+  margin-bottom: 15px;
+}
+.tour .tour-cards .card-content .desc {
+  margin-bottom: 15px;
+  line-height: 22px;
+}
+button {
+  padding: 8px 16px;
+  background-color: black;
+  color: #ffffff;
+  font-size: 15px;
+}
+
+/*  contact section */
+
+.contact {
+  padding: 80px 250px;
+}
+.contact .contact-header {
+  text-align: center;
+  margin-top: 1px;
+}
+.contact .contact-header h2 {
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+  font-weight: 200;
+  font-size: 30px;
+}
+.contact .contact-header p {
+  font-style: italic;
+  color: gray;
+  margin-bottom: 50px;
+}
+.contact .form-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+.form-container .form-info p {
+  margin-bottom: 5px;
+  font-size: 18px;
+  font-weight: 500;
+}
+.contact .contact-form {
+  width: 385px;
+}
+
+.contact .contact-form input {
+  padding: 10px 15px;
+}
+
+.contact .contact-form .first-inputs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact .contact-form .half {
+  width: 100%;
+}
+
+.contact .last-input {
+  display: flex;
+  align-items: center;
+}
+
+.contact .contact-form .full {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.contact .contact-form button {
+  border: none;
+  margin-top: 10px;
+  float: right;
+  cursor: pointer;
+  text-transform: uppercase;
+  padding: 10px 15px;
+}
+
+.contact .contact-form button:hover {
+  background-color: rgb(196, 196, 196);
+  color: black;
+}
+/* Map Section */
+.map .map-img img {
+  width: 100%;
+}
+.footer {
+  text-align: center;
+  color: gray;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 64px 16px;
+}
+.footer-content a {
+  color: gray;
+}
+
+/* Media queries */
+
+
+
+@media screen and (max-width: 1050px) {
+  .band {
+    padding: 100px 100px;
+  }
+
+  .tour {
+    padding: 100px 100px;
+  }
+
+  .contact {
+    padding: 80px 100px;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .band {
+    padding: 100px 30px;
+  }
+
+  .band-members {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .band-members .member {
+    width: 250px;
+  }
+
+  .tour {
+    padding: 100px 30px;
+  }
+
+  .contact {
+    padding: 80px 30px;
+  }
+
+  .contact .form-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact .contact-form {
+    width: 100%;
+  }
+
+  .contact .contact-form .first-inputs {
+    gap: 10px;
+    flex-direction: column;
+  }
+
+  .contact .contact-form .half {
+    width: 94%;
+  }
+
+  .tour-cards {
+    flex-direction: column;
+  }
+  .footer {
+    padding: 30px;
+  }
+}

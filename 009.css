@@ -1,0 +1,47 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: bisque;
+  padding: 20px 100px;
+  font-family: sans-serif;
+}
+
+.navbar h4 {
+  font-size: 25px;
+  font-weight: 300;
+  text-transform: uppercase;
+}
+
+.navbar ul {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+}
+
+.navbar ul a {
+  text-decoration: none;
+  color: black;
+}
+
+.navbar button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.navbar .post-btn {
+  border: 2px solid black;
+  background: transparent;
+}
+
+.navbar .login-btn {
+  background-color: green;
+  border: 2px solid green;
+  color: #ffffff;
+}

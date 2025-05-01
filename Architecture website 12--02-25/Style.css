@@ -1,0 +1,222 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 36px;
+  font-size: 15px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  letter-spacing: 3px;
+  text-transform: capitalize;
+  text-align: center;
+  position: sticky;
+  left: 0;
+  top: 0;
+  box-shadow: 0 2px 8px rgb(198, 192, 192);
+  background-color: white;
+  z-index: 100;
+}
+.nav-items {
+  display: flex;
+  gap: 8px;
+  list-style-type: none;
+}
+.nav-items a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+.navbar li:hover {
+  background-color: rgb(198, 192, 192);
+}
+.nav-items li {
+  padding: 8px 16px;
+}
+
+.navbar h4 {
+  display: flex;
+  align-items: center;
+}
+.navbar h4:hover {
+  background-color: rgb(198, 192, 192);
+}
+.navbar h4 a {
+  text-decoration: none;
+  color: black;
+  font-weight: 400;
+}
+.navbar h4 span {
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+/* architecture-section */
+
+.architecture {
+  background-image: url(imgs/architect.jpg);
+  height: 100vh;
+  background-size: cover;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 36px;
+  letter-spacing: 3px;
+  color: #f1f1f1;
+}
+.architecture-content .first-span {
+  background-color: rgba(0, 0, 0, 0.629);
+  padding: 8px 16px;
+  text-transform: uppercase;
+}
+/* project-section */
+.project {
+  padding: 32px 32px;
+}
+.project .project-cards {
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project .project-cards .card {
+  width: 300px;
+  position: relative;
+}
+.project-cards .card p {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: black;
+  color: #ffffff;
+  padding: 10px;
+}
+
+.project-cards .card img {
+  width: 100%;
+}
+
+/* about-section */
+.about {
+  padding: 32px 32px;
+  font-size: 15px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.about .about-content .first-para {
+  text-transform: capitalize;
+  padding: 32px 0px;
+  font-size: 20px;
+}
+.about-content .second-para {
+  line-height: 24px;
+}
+.cards {
+  display: flex;
+  gap: 15px;
+}
+.cards img {
+  width: 100%;
+  margin-top: 50px;
+  margin-bottom: 32px;
+}
+.cards h3 {
+  font-size: 24px;
+  font-weight: 400;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.cards .first-para {
+  color: rgb(156, 156, 156);
+  margin: 15px 0px;
+  font-size: 15px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.cards p {
+  line-height: 22px;
+  font-size: 15px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.cards button {
+  margin-top: 15px;
+  padding: 8px 120px;
+  border: none;
+  font-size: 15px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-transform: capitalize;
+  text-align: center;
+}
+button:hover {
+  background-color: rgb(156, 156, 156);
+}
+
+/* contact-section */
+.contact {
+  padding: 32px 32px;
+}
+.contact .contact-info h3 {
+  font-size: 26px;
+  font-weight: 200;
+  padding: 26px 0px;
+}
+.contact-info p {
+  font-size: 15px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-bottom: 15px;
+}
+.contact-info input {
+  width: 100%;
+  padding: 12px 5px;
+  margin-bottom: 16px;
+  text-transform: capitalize;
+  font-size: 15px;
+}
+.contact-info button {
+  background-color: black;
+  color: white;
+  padding: 12px 26px;
+  border: none;
+  text-transform: capitalize;
+}
+.map {
+  background-image: url(imgs/map.jpg);
+  height: 100vh;
+  margin: 32px 32px 5px 32px;
+}
+.footer {
+  background-color: black;
+  color: white;
+  padding: 36px 0px;
+  text-align: center;
+}
+.footer a {
+  color: white;
+}
+.footer a:hover {
+  color: green;
+}
+
+/* media quiery */
+@media screen and (max-width: 1268px) {
+ 
+  .architecture {
+    
+   width: 1400px;
+    
+  }
+}
+@media screen and (max-width: 1004px){
+  .project {
+    padding: 32px 5px;
+  }
+}
+@media screen and (max-width: 956px){
+  .about {
+    padding: 32px 5px;
+   
+ 
+  }
+}
